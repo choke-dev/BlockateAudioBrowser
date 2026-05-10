@@ -72,6 +72,7 @@
     "@scalar/sveltekit": "^0.1.16",
     "@supabase/supabase-js": "^2.50.5",
     "@urbanzoo/remove-accents": "^1.0.2",
+    "@vercel/analytics": "^2.0.1",
     "dotenv": "^17.1.0",
     "drizzle-orm": "^0.40.1",
     "drizzle-seed": "^0.3.1",
